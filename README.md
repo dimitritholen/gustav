@@ -1,3 +1,5 @@
+> **Archived.** Built in August 2025 as a sprint orchestrator for Claude Code: it turns a product requirements document into researched, milestone-based tasks made of slash commands and Python helpers. It predates Claude Code's plugins and Skills (both October 2025) and its built-in task management (January 2026), which now cover much of this ground. Thanks to everyone who starred and forked it.
+
                    ██████   ██    ██  ███████  ████████   █████   ██    ██
                   ██        ██    ██  ██          ██     ██   ██  ██    ██
                   ██   ███  ██    ██  ███████     ██     ███████  ██    ██
